@@ -3,6 +3,11 @@
   "author": "Workbench Classics",
   "version": "1.2.1",
   "license": "MIT",
+  "homepage": "https://workbenchclassics.com/projects/orange-kid-redux/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Workbench-Classics/orange-kid-redux.git"
+  },
   "keywords": [
     "pebble-app"
   ],

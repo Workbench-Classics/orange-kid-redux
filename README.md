@@ -1,7 +1,8 @@
 # Orange Kid Redux
 
 A watchface that tells the time roughly, in big blocky words:
-"A little after / Seven / Thirty".
+"A little after / Seven / Thirty". See it in action on its
+[project page](https://workbenchclassics.com/projects/orange-kid-redux/).
 
 By [Workbench Classics](https://workbenchclassics.com). It is a rewrite for current Pebble watches, and it exists
 thanks to the people who made it first:
