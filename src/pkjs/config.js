@@ -189,7 +189,7 @@ module.exports = [
   { type: 'submit', defaultValue: 'Save' },
   {
     type: 'text',
-    defaultValue: '<b>Made by Workbench Classics.</b> This watchface is free. If you enjoy it, you can support it with a purchase from our shop: <a href="https://workbenchclassics.com" target="_blank" style="color:#ff4700">workbenchclassics.com</a>'
+    defaultValue: '<b>Made by Workbench Classics.</b> This watchface is free. If you enjoy it, you can support it with a purchase from our shop: <a id="shop" href="https://workbenchclassics.com" target="_blank" style="color:#ff4700">workbenchclassics.com</a>'
   },
   {
     type: 'text',
