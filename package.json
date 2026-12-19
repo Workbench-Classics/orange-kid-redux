@@ -1,0 +1,63 @@
+{
+  "name": "orange-kid-redux",
+  "author": "Workbench Classics",
+  "version": "1.2.1",
+  "license": "MIT",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  },
+  "pebble": {
+    "displayName": "Orange Kid Redux",
+    "uuid": "1a0b2f8e-71f8-4255-bed1-91c5c9d2700a",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "flint",
+      "emery",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "capabilities": [
+      "configurable"
+    ],
+    "messageKeys": [
+      "InvertMode",
+      "BTNotification",
+      "TextColor",
+      "BackgroundColor",
+      "DateColor",
+      "DateFormat",
+      "BatteryMode",
+      "ShowCredits",
+      "Style",
+      "WindowFlavor",
+      "Fuzziness",
+      "HourWords",
+      "ItIsGrace",
+      "FlickTime",
+      "Border",
+      "BorderColor",
+      "BorderShadeColor"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
