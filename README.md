@@ -115,7 +115,7 @@ cc -o /tmp/fuzzy_time_test tests/fuzzy_time_test.c src/c/fuzzy_time.c && /tmp/fu
 | `src/c/settings.c` | Receives and saves settings |
 | `src/c/bluetooth_alert.c` | Vibration on disconnect and reconnect |
 | `src/pkjs/` | The settings page shown on the phone |
-| `store/` | Images for the store, recorded by `tools/record_store_images.py` |
+| `store/` | Images for the store, recorded by `tools/record_store_images.py`, and banners made by `tools/make_banners.py` |
 
 ## License
 
