@@ -1,4 +1,4 @@
-"""Draws the store's 720x320 banner for each watch, from the images in store/.
+"""Draws the store's icons, and its 720x320 banner for each watch, from the images in store/.
 
 Needs Pillow. Run from the project folder, after tools/record_store_images.py:
     python3 tools/make_banners.py
@@ -87,6 +87,25 @@ def make(watch):
     banner.save(f"store/{watch}_banner.png", optimize=True)
 
 
+def make_icon(size, pitch):
+    """The O and K of the watch's menu icon, in the banner's colors."""
+    art = Image.open("resources/images/menu_icon.png").convert("L")
+    left, top, right, bottom = art.getbbox()
+    split = next(x for x in range(left, right) if not art.crop((x, top, x + 1, bottom)).getbbox())
+    icon = Image.new("RGB", (size, size), ORANGE)
+    draw = ImageDraw.Draw(icon)
+    x0, y0 = (size - (right - left) * pitch) // 2, (size - (bottom - top) * pitch) // 2
+    for y in range(top, bottom):
+        for x in range(left, right):
+            if art.getpixel((x, y)):
+                dot_x, dot_y = x0 + (x - left) * pitch, y0 + (y - top) * pitch
+                draw.rectangle((dot_x, dot_y, dot_x + pitch - 1, dot_y + pitch - 1),
+                               fill=BLACK if x < split else WHITE)
+    icon.save(f"store/icon_{size}.png", optimize=True)
+
+
 if __name__ == "__main__":
+    make_icon(80, 3)
+    make_icon(144, 5)
     for name in ("aplite", "basalt", "chalk", "diorite", "flint", "emery", "gabbro"):
         make(name)

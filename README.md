@@ -1,8 +1,11 @@
 # Orange Kid Redux
 
+![Orange Kid Redux: time, roughly](store/banner.png)
+
 A watchface that tells the time roughly, in big blocky words:
 "A little after / Seven / Thirty". See it in action on its
-[project page](https://workbenchclassics.com/projects/orange-kid-redux/).
+[project page](https://workbenchclassics.com/projects/orange-kid-redux/), or
+**[get it from the Pebble store](https://apps.repebble.com/5166272454f14a3f91c0e529)**.
 
 By [Workbench Classics](https://workbenchclassics.com). It is a rewrite for current Pebble watches, and it exists
 thanks to the people who made it first:
@@ -115,7 +118,7 @@ cc -o /tmp/fuzzy_time_test tests/fuzzy_time_test.c src/c/fuzzy_time.c && /tmp/fu
 | `src/c/settings.c` | Receives and saves settings |
 | `src/c/bluetooth_alert.c` | Vibration on disconnect and reconnect |
 | `src/pkjs/` | The settings page shown on the phone |
-| `store/` | Images for the store, recorded by `tools/record_store_images.py`, and banners made by `tools/make_banners.py` |
+| `store/` | Images for the store, recorded by `tools/record_store_images.py`, and icons and banners made by `tools/make_banners.py` |
 
 ## License
 
